@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(stat -c '%s' \"c:/Users/max/Git/FormsPrefillGenerator/forms_config.json\")",
+      "Read(//c/Users/max/Git/FormsPrefillGenerator/**)",
+      "Bash(dotnet add *)",
+      "Bash(dotnet build *)",
+      "Bash(dotnet run *)"
+    ]
+  }
+}

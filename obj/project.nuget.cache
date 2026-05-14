@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "phtRHWBmtN8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\max\\Git\\FormsPrefillGenerator\\FormsPrefillGenerator.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\max\\.nuget\\packages\\csvhelper\\33.1.0\\csvhelper.33.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,17 @@
+C:\Users\max\Git\FormsPrefillGenerator\bin\Debug\net10.0\FormsPrefillGenerator.exe
+C:\Users\max\Git\FormsPrefillGenerator\bin\Debug\net10.0\FormsPrefillGenerator.deps.json
+C:\Users\max\Git\FormsPrefillGenerator\bin\Debug\net10.0\FormsPrefillGenerator.runtimeconfig.json
+C:\Users\max\Git\FormsPrefillGenerator\bin\Debug\net10.0\FormsPrefillGenerator.dll
+C:\Users\max\Git\FormsPrefillGenerator\bin\Debug\net10.0\FormsPrefillGenerator.pdb
+C:\Users\max\Git\FormsPrefillGenerator\bin\Debug\net10.0\CsvHelper.dll
+C:\Users\max\Git\FormsPrefillGenerator\obj\Debug\net10.0\FormsPrefillGenerator.csproj.AssemblyReference.cache
+C:\Users\max\Git\FormsPrefillGenerator\obj\Debug\net10.0\FormsPrefillGenerator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\max\Git\FormsPrefillGenerator\obj\Debug\net10.0\FormsPrefillGenerator.AssemblyInfoInputs.cache
+C:\Users\max\Git\FormsPrefillGenerator\obj\Debug\net10.0\FormsPrefillGenerator.AssemblyInfo.cs
+C:\Users\max\Git\FormsPrefillGenerator\obj\Debug\net10.0\FormsPrefillGenerator.csproj.CoreCompileInputs.cache
+C:\Users\max\Git\FormsPrefillGenerator\obj\Debug\net10.0\FormsPre.2B362E54.Up2Date
+C:\Users\max\Git\FormsPrefillGenerator\obj\Debug\net10.0\FormsPrefillGenerator.dll
+C:\Users\max\Git\FormsPrefillGenerator\obj\Debug\net10.0\refint\FormsPrefillGenerator.dll
+C:\Users\max\Git\FormsPrefillGenerator\obj\Debug\net10.0\FormsPrefillGenerator.pdb
+C:\Users\max\Git\FormsPrefillGenerator\obj\Debug\net10.0\FormsPrefillGenerator.genruntimeconfig.cache
+C:\Users\max\Git\FormsPrefillGenerator\obj\Debug\net10.0\ref\FormsPrefillGenerator.dll
